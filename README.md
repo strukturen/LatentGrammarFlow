@@ -9,6 +9,8 @@ Latent Grammar Flow (LGF) is a methodology for the end-to-end discovery of symbo
 - LGF: contains the code to train LGF and discover equations with LGF.
 - Plots: contains csv-files of the discovered equations by all models and jupyter notebooks to visualize the results
 
+This repository uses [Git LFS](https://git-lfs.com) to store large files (denoising models). Files matching '*/denoising_model.pt' are managed by LFS, as configured in '.gitattributes'.
+
 ## Getting started
 To test LGF, please install the requirements of the file 'requirements.txt' in the LGF folder. Other packages might be necessary to run the other methods of the benchmarks.
 
