@@ -1,0 +1,18 @@
+# General configs
+state: 'generation'
+device: 'cpu'                  # cuda or cpu
+
+sampler:
+    noise: 10                   # add noise to make it more generative
+    x1_temp: 1                  # sharpness of diffusion model, small = less diverse / more exploitative
+    do_purity_sampling: False   # Should we use purity sampling?
+    purity_temp: 1.0            # Temperature for purity sampling (only relevant if do_purity_sampling=True)
+    argmax_final: True          # Should we use argmaxing in the last generation step?
+    max_t: 0.98                 # Maximal time point during generation
+    dt: 0.01                    # Time step for Euler-method
+    sample_zero_time_pads: True # Should we sample SMILES padding at time zero?
+    guide_temp: 1               # Guidance temperature, small = less diverse / more exploitative
+    grad_approx: True           # Use Taylor-approximated guidance (TAG) or not
+    seed: 42                    # Seed to be used to initialize random states of generation
+    batch_size: 100             # How many samples to draw in parallel
+    max_iterations: 1000        # The maximal number of times the generator is invoked

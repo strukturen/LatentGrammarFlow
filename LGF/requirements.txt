@@ -1,0 +1,14 @@
+h5py>=3.16.0
+matplotlib>=3.11.2
+ml_collections>=1.1.0
+nltk>=3.10.3
+numpy>=2.5.3
+pandas>=3.0.6
+scipy>=1.18.1
+sortedcontainers>=2.4.0
+symengine>=0.14.1
+sympy>=1.14.0
+torch>=2.14.0
+tqdm>=4.70.1
+typing_extensions>=4.16.0
+typing-inspection>=0.4.4

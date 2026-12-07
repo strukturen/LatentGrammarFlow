@@ -1,0 +1,101 @@
+# General configs
+state: 'train'
+device: 'cpu'                  # cuda or cpu
+load_data: False
+logger: True
+outputs_dir: './../Plots/LGF_results/B2/'
+models_save_dir: './../Plots/LGF_results/B2/'
+models_load_dir: './../Plots/LGF_results/B2/'
+
+fix_pads: True
+num_timesteps: null            # if defined = DiGress, else FM
+
+data:
+    dataloaders:
+        train:
+            batch_size: 500
+        validation:
+            batch_size: 500
+
+    shape: 96                  # length of sequence = LATENT*(FSQ_LEVELS+1)/2, OLD: 68, B3 VF: 64, B3 VF Simple: 72, B2: 96
+    S: 5                       # Number of rules / possible states (+1 for masking?), others 4, B3 VF Simple: 5, B2: 5
+    pad_index: null
+
+denoising_model:
+    num_hidden: 2
+    hidden_dim: 5000
+    activation_fn:
+        name: 'ReLU'
+        params: null
+    p_dropout: 0.2
+    eps: 1e-10
+    init_seed: 42
+    fix_pads: True
+    save_name: 'denoising_model.pt'
+    stack_time: False
+
+order_predictor_model:
+    y_guide_name: 'order'
+    hidden_dims: [500]
+    activation_fn:
+        name: 'ELU'
+        params: null
+    p_dropout: 0.2
+    eps: 1e-10
+    init_seed: 42
+    type: 'categorical'
+    stack_time: False
+
+optimizer_predictor_model_TAG:
+    y_guide_name: 'optim'
+    hidden_dims: [500]
+    activation_fn:
+        name: 'ELU'
+        params: null
+    p_dropout: 0.2
+    eps: 1e-10
+    init_seed: 11
+    type: 'dynamic_continuous'
+    stack_time: False
+
+stability_predictor_model_TAG:
+    y_guide_name: 'stab'
+    hidden_dims: [500]
+    activation_fn:
+        name: 'ELU'
+        params: null
+    p_dropout: 0.2
+    eps: 1e-10
+    init_seed: 9
+    type: 'categorical' # boolean
+    stack_time: False
+
+training:
+    denoising_model:
+        optimizer: 'Adam'
+        lr: 0.0001
+        num_epochs: 300
+        seed: 42
+        clip_grad: True
+        warmup: 0                   # Specify learning rate warmup. Remark: Learning rate warmup is only used when specified 'warmup' is bigger than 0.
+    order_predictor_model:
+        optimizer: 'Adam'
+        lr: 0.0001
+        num_epochs: 200
+        seed: 42
+        clip_grad: True
+        warmup: 0                   # Specify learning rate warmup. Remark: Learning rate warmup is only used when specified 'warmup' is bigger than 0.
+    optimizer_predictor_model_TAG:
+        optimizer: 'Adam'
+        lr: 0.0001
+        num_epochs: 200
+        seed: 11
+        clip_grad: True
+        warmup: 0                   # Specify learning rate warmup. Remark: Learning rate warmup is only used when specified 'warmup' is bigger than 0.
+    stability_predictor_model_TAG:
+        optimizer: 'Adam'
+        lr: 0.0001
+        num_epochs: 200
+        seed: 9
+        clip_grad: True
+        warmup: 0                   # Specify learning rate warmup. Remark: Learning rate warmup is only used when specified 'warmup' is bigger than 0.
