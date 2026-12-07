@@ -42,7 +42,7 @@ The code of the discrete flow model with discrete (which includes the Python fil
 
 The code for the finite scalar quantisation ('LGF/src/finitescalarquantizer.py') is based on the paper by Mentzer et al. 2023 titled 'Finite Scalar Quantization: VQ-VAE Made Simple' (Link: https://doi.org/10.48550/arXiv.2309.15505) from the GitHub repository (https://github.com/duchenzhuang/FSQ-pytorch). A minor modification is denoted by "Adaptation by Karin Yu".
 
-## Citing CORRECT
+## Citing
 If you are using the code or find it useful, please consider citing the preprint. The journal paper has been accepted and is currently in-press, once published we will update the citation below.
 ```
     @misc{yu_lgf_2025,
