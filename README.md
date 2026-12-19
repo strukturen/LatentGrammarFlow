@@ -45,13 +45,16 @@ The code for the finite scalar quantisation ('LGF/src/finitescalarquantizer.py')
 ## Citing
 If you are using the code or find it useful, please consider citing the preprint. The journal paper has been accepted and is currently in-press, once published we will update the citation below.
 ```
-    @misc{yu_lgf_2025,
-      title = {Neuro-{Symbolic} {ODE} {Discovery} with {Latent} {Grammar} {Flow}},
-      author={Yu, Karin and Chatzi, Eleni and Kissas, Georgios},
-      url = {https://arxiv.org/abs/2604.16232},
-	  doi = {10.48550/arXiv.2604.16232},
-	  publisher = {Elsevier},
-      language = {en},
-	  year = {2026},
-    }
+@article{yu_lgf_2027,
+title = {Neuro-symbolic ODE discovery with Latent Grammar Flow},
+journal = {Mechanical Systems and Signal Processing},
+volume = {264},
+pages = {115370},
+year = {2027},
+issn = {0888-3270},
+doi = {https://doi.org/10.1016/j.ymssp.2026.115370},
+url = {https://www.sciencedirect.com/science/article/pii/S088832702601527X},
+author = {Karin Yu and Eleni Chatzi and Georgios Kissas},
+keywords = {Deep generative models, Flow, Formal grammars, Dynamical systems, Symbolic regression, Equation discovery},
+}
 ```
