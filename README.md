@@ -1,6 +1,6 @@
 # Latent Grammar Flow (LGF)
 
-This repository contains the code for the journal paper 'Neuro-Symbolic ODE Discovery with Latent Grammar Flow' accepted in Mechanical Systems & Signal Processing by K. Yu, E. Chatzi and G. Kissas. The link will be added, once the journal paper has been published. A previous version as a preprint is available under https://arxiv.org/abs/2604.16232.
+This repository contains the code for the journal paper 'Neuro-Symbolic ODE Discovery with Latent Grammar Flow' published in Mechanical Systems & Signal Processing by K. Yu, E. Chatzi and G. Kissas, available under [https://doi.org/10.1016/j.ymssp.2026.115370](https://doi.org/10.1016/j.ymssp.2026.115370).
 
 Latent Grammar Flow (LGF) is a methodology for the end-to-end discovery of symbolic ordinary differential equations (ODEs) while inducing certain domain knowledge as prescribed properties. It combines formal grammars with dimensionality reduction and a flow model with guidance to efficiently search high-dimensional combinatorial spaces. Grammars allow us to embed domain knowledge and structure in both the generation of large pretrained libraries as well as the inference process. Thereby, it effectively reduces the exploration space. LGF further employs a discrete flow model with discrete guidance to induce domain knowledge (system order and stability) and guide the discovery process. LGF has been validated on first- and second-order linear and nonlinear ODEs with examples from structural dynamics.
 
@@ -50,7 +50,8 @@ If you are using the code or find it useful, please consider citing the preprint
       author={Yu, Karin and Chatzi, Eleni and Kissas, Georgios},
       url = {https://arxiv.org/abs/2604.16232},
 	  doi = {10.48550/arXiv.2604.16232},
-	  publisher = {arXiv},
+	  publisher = {Elsevier},
+      language = {en},
 	  year = {2026},
     }
 ```
